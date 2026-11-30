@@ -31,4 +31,15 @@
 20.write a program to month finder.(if-elif-else ladder)
 21.write a program to check the atm pin and withdrawal amount.(nested if)
 22.write a progrm to check the two numbers are equal or not.(if-else)
-
+23.write a program to check the password verification.(while loop)
+24.write a program to check wheather a number is a palindrome (if-else)
+25.write a program to check wheather a person can apply for A loan(age at least 21 and salary at least 25,000)(if-else)
+26.write a program to check wheather a given character is vowel or constant.(if-else)
+27.create a grading system with 7 different grades based on marks.(if-elif-else ladder)
+28.create a railway ticket fare calculator based on passenger age and travel class.(if-elif-else ladder)
+29.create a salary calculator based on basic salary:
+-below 15,000:5%bonus
+-15,000-30,000:10% bonus
+-30,001-50,000:15% bonus
+-above 50,000:20% bonus
+(if-elif-else ladder)
