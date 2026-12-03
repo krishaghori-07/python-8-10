@@ -45,3 +45,6 @@
 (if-elif-else ladder)
 30.create a calculator thats supports addition, subtraction, multiplication,division,,modulus and exponiation.(if-elif-else ladder)
 31.creae a bmi calculator that displays nderweight,normal,overweight and obese.(if-elif-else ladder)
+32.write a program to print numbers from 1 to 10.(for/while loop)
+33.write a program to print numbers from 10 to 1.(for/while loop)
+34.write a program to print the all even numbers from 1 to 50.(for/while loop)
