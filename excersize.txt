@@ -51,4 +51,11 @@
 35.calculate the sum of numbers from 1 to 50.(for/while).
 36.give the user 3 chances to enter the correct password.(for/while).
 37.display a food menu,accept multiple orders and calcuulate the final bill.(nested loop)
+38.make one number pyramid
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5
+39.make one bank account simulator:allow users to deposit and withdraw money repetadly until they select exit.
 
