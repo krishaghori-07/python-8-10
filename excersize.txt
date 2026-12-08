@@ -60,4 +60,6 @@
 39.make one bank account simulator:allow users to deposit and withdraw money repetadly until they select exit.
 40.name repeater:ask the user for thier name and print it 10 times.(for/while)
 41.positive and negative counter:accept 10 numbers and count positive ,negative and zero values.(for/while)
+42.create tuple of 10 numbers and print the first,fifth and last elements.(tuple)
+43.create two tuples and combine them into one tuple.
 
