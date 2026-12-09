@@ -62,4 +62,5 @@
 41.positive and negative counter:accept 10 numbers and count positive ,negative and zero values.(for/while)
 42.create tuple of 10 numbers and print the first,fifth and last elements.(tuple)
 43.create two tuples and combine them into one tuple.
-
+44.create a function welcome() that prints "welcome to python programming"
+45.create a function add() that accepts two numbers and print thier sum.
