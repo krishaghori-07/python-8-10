@@ -64,3 +64,6 @@
 43.create two tuples and combine them into one tuple.
 44.create a function welcome() that prints "welcome to python programming"
 45.create a function add() that accepts two numbers and print thier sum.
+46.create a function that returns the cube of the given number by the user.
+47.create a function that calculates the factorial of a number.
+48.create a functin that checks wheather a given number is positive,negative or zero.
