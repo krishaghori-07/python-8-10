@@ -67,3 +67,5 @@
 46.create a function that returns the cube of the given number by the user.
 47.create a function that calculates the factorial of a number.
 48.create a functin that checks wheather a given number is positive,negative or zero.
+49.create a lambda function to substract two numbers.
+50.create a lambda function to check weather a number is even or odd.
