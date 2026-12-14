@@ -69,3 +69,5 @@
 48.create a functin that checks wheather a given number is positive,negative or zero.
 49.create a lambda function to substract two numbers.
 50.create a lambda function to check weather a number is even or odd.
+51.create a function named check_age() that accepts age and returns wheather the person is eligible to vote. 
+52.create a lambda function and find the square of given number.
