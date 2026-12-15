@@ -71,3 +71,9 @@
 50.create a lambda function to check weather a number is even or odd.
 51.create a function named check_age() that accepts age and returns wheather the person is eligible to vote. 
 52.create a lambda function and find the square of given number.
+53.use map function to mmultiply everynumber by 5.
+numbers:[2,4,6,8,10]
+54.use map function to convert all names into lowercase.
+55.use map function to substract 5 from every number.
+56.use map() to calculate the cube of every number.
+57.use map() to add 100 to every number using lambda. 
