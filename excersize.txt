@@ -77,3 +77,6 @@ numbers:[2,4,6,8,10]
 55.use map function to substract 5 from every number.
 56.use map() to calculate the cube of every number.
 57.use map() to add 100 to every number using lambda. 
+58.find all numbers greater than 50 from the list(use filter()).
+59.find all numbers divisible by 5(use filter()).
+60.use lambda function to find numbers less than 100.
