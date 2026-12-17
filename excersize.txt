@@ -80,3 +80,8 @@ numbers:[2,4,6,8,10]
 58.find all numbers greater than 50 from the list(use filter()).
 59.find all numbers divisible by 5(use filter()).
 60.use lambda function to find numbers less than 100.
+61.sort[90,20,60,10,40]in ascending order.
+62.sort five student name alphabatically.
+63.sort words according to thier length.
+64.sort names in reverse alphabetical order.
+65.sort[15,45,30,26,76,100]in descending order.
