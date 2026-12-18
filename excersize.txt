@@ -85,3 +85,5 @@ numbers:[2,4,6,8,10]
 63.sort words according to thier length.
 64.sort names in reverse alphabetical order.
 65.sort[15,45,30,26,76,100]in descending order.
+66.addition module:create a function to add two numbers.
+67.sqaure module:create a function to calculate the square of a number.
