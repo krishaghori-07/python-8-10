@@ -87,3 +87,6 @@ numbers:[2,4,6,8,10]
 65.sort[15,45,30,26,76,100]in descending order.
 66.addition module:create a function to add two numbers.
 67.sqaure module:create a function to calculate the square of a number.
+68.create an outer function with a variable salary=25000 and access it inside a inner function.
+69.create a program using the global keyword to change a student's marks.
+70.create a global variable of your name and print it inside a function.
