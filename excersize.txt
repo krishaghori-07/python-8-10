@@ -90,3 +90,8 @@ numbers:[2,4,6,8,10]
 68.create an outer function with a variable salary=25000 and access it inside a inner function.
 69.create a program using the global keyword to change a student's marks.
 70.create a global variable of your name and print it inside a function.
+71.use datetime module to display the current date.
+72.use the calendar module to display the calendar of janumary 2027.
+73.use math module to calculate the square root of 144.
+74.create a program using the global keyword to change a student's marks.
+75.create a program using nonlocal keyword to change a value of a variable.
