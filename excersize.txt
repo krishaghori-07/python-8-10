@@ -95,3 +95,8 @@ numbers:[2,4,6,8,10]
 73.use math module to calculate the square root of 144.
 74.create a program using the global keyword to change a student's marks.
 75.create a program using nonlocal keyword to change a value of a variable.
+76.take a name from the user and print it in uppercase.
+77.display all keys and values of dictionary.
+78.removes duplicate values from a list using set.
+79.create a dictionary of 5 students and thier marks.
+80.convert the negative value into positive value usign math module.
