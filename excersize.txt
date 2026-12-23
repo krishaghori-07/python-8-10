@@ -100,3 +100,5 @@ numbers:[2,4,6,8,10]
 78.removes duplicate values from a list using set.
 79.create a dictionary of 5 students and thier marks.
 80.convert the negative value into positive value usign math module.
+81.create a list of 5 student names and use shuffle() to randomly change thier order.
+82.create a list of 10 numbers and select 4 random numbers using choices().
