@@ -102,3 +102,7 @@ numbers:[2,4,6,8,10]
 80.convert the negative value into positive value usign math module.
 81.create a list of 5 student names and use shuffle() to randomly change thier order.
 82.create a list of 10 numbers and select 4 random numbers using choices().
+83.replace "a" with "@" in "Banana".
+84.replace spaces with underscores(_).
+85.split "10-20-30-40-50" using hyphen.
+86.split "hello#wprld#python" using hash(#).
