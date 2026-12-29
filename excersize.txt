@@ -106,3 +106,5 @@ numbers:[2,4,6,8,10]
 84.replace spaces with underscores(_).
 85.split "10-20-30-40-50" using hyphen.
 86.split "hello#wprld#python" using hash(#).
+87.take the datetime modle and get the date of today.
+88.take the datetime module and get the hours,minutes and seconds from it.
