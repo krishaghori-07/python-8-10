@@ -108,3 +108,4 @@ numbers:[2,4,6,8,10]
 86.split "hello#wprld#python" using hash(#).
 87.take the datetime modle and get the date of today.
 88.take the datetime module and get the hours,minutes and seconds from it.
+89.make one module of datetime and make the compare date dynamically.(it means take the input from the user).
